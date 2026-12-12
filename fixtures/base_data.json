@@ -1,0 +1,24 @@
+[
+  {"model": "core.item", "pk": 1, "fields": {"code": "grapes", "name": "Виноград", "unit": "кг", "kind": "material", "is_active": true}},
+  {"model": "core.item", "pk": 2, "fields": {"code": "mezga", "name": "Мезга", "unit": "кг", "kind": "semi", "is_active": true}},
+  {"model": "core.item", "pk": 3, "fields": {"code": "wine_material", "name": "Виноматериал", "unit": "л", "kind": "product", "is_active": true}},
+  {"model": "core.item", "pk": 4, "fields": {"code": "pomace", "name": "Выжимка", "unit": "кг", "kind": "byproduct", "is_active": true}},
+  {"model": "core.item", "pk": 5, "fields": {"code": "yeast", "name": "Дрожжи винные", "unit": "кг", "kind": "material", "is_active": true}},
+
+  {"model": "core.equipment", "pk": 1, "fields": {"inventory_no": "DR-01", "name": "Дробилка-гребнеотделитель", "capacity": "3000.000", "status": "available", "is_tank": false}},
+  {"model": "core.equipment", "pk": 2, "fields": {"inventory_no": "TK-01", "name": "Ёмкость брожения №1", "capacity": "2000.000", "status": "available", "is_tank": true}},
+  {"model": "core.equipment", "pk": 3, "fields": {"inventory_no": "PR-01", "name": "Пресс пневматический", "capacity": "1500.000", "status": "available", "is_tank": false}},
+
+  {"model": "core.department", "pk": 1, "fields": {"code": "SHOP-WIN", "name": "Цех переработки"}},
+  {"model": "core.department", "pk": 2, "fields": {"code": "POMACE-ST", "name": "Склад выжимки"}},
+
+  {"model": "quality.indicator", "pk": 1, "fields": {"code": "TEMP", "name": "Температура брожения", "unit": "°C"}},
+  {"model": "quality.indicator", "pk": 2, "fields": {"code": "DENS", "name": "Плотность сусла", "unit": "г/см³"}},
+  {"model": "quality.indicator", "pk": 3, "fields": {"code": "SUGAR", "name": "Массовая доля сахара", "unit": "%"}},
+
+  {"model": "quality.controlpoint", "pk": 1, "fields": {"code": "CP-FERM", "name": "Брожение", "description": "Ежедневный контроль"}},
+  {"model": "quality.controlpoint", "pk": 2, "fields": {"code": "CP-INPUT", "name": "Входной контроль", "description": "Приёмка винограда"}},
+
+  {"model": "quality.indicatornorm", "pk": 1, "fields": {"indicator": 1, "control_point": 1, "item": null, "min_value": "18.0000", "max_value": "26.0000", "frequency": "каждые 12 часов"}},
+  {"model": "quality.indicatornorm", "pk": 2, "fields": {"indicator": 2, "control_point": 1, "item": null, "min_value": "0.9950", "max_value": "1.1000", "frequency": "каждые 12 часов"}}
+]
